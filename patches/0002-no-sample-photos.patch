@@ -1,0 +1,14 @@
+diff --git a/src/app/utils/demo-notes.ts b/src/app/utils/demo-notes.ts
+index 81aac63..a997d57 100644
+--- a/src/app/utils/demo-notes.ts
++++ b/src/app/utils/demo-notes.ts
+@@ -18,7 +18,8 @@ export interface DemoNoteOptions {
+ 
+ // Photos for the Photo Album note, bundled with the app and loaded when the
+ // example notes are created rather than built into the code.
+-export const demoAlbumPhotoFiles = ['spiral-stairs.webp', 'latte-art.webp', 'mountain-lake.webp', 'aurora.webp', 'wave.webp'] as const;
++// This build: left out, they come without a source or a license.
++export const demoAlbumPhotoFiles: readonly string[] = [];
+ 
+ export async function loadDemoAlbumPhotos(): Promise<File[]> {
+   const photos = await Promise.all(demoAlbumPhotoFiles.map(async name => {

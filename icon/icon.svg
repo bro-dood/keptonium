@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- Adaptive icon: the tile stays inside the middle 66 units that every launcher shows. -->
+  <rect x="28" y="28" width="52" height="52" rx="9" fill="#FFE27A"/>
+  <path d="M62 28h9a9 9 0 0 1 9 9v9z" fill="#F4B63F"/>
+  <text x="53" y="68" text-anchor="middle" font-family="Roboto" font-weight="800" font-size="31" fill="#12353B">Kp</text>
+</svg>

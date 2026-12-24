@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="action_cancel">Abbrechen</string>
+    <string name="action_next">Weiter</string>
+
+    <!-- Serververbindung -->
+    <string name="server_setup_title">Mit deinem Kept-Server verbinden</string>
+    <string name="server_setup_intro">Gib die Adresse deines Kept-Servers ein. Deine Notizen werden dann von dort geladen und bleiben auf allen Geräten synchron.</string>
+    <string name="server_setup_url_label">Serveradresse</string>
+    <string name="server_setup_connect">Verbinden</string>
+    <string name="server_forget_failed">Keptonium konnte die Serveradresse nicht entfernen.</string>
+    <string name="server_error_invalid_url">Gib eine gültige Adresse ein, zum Beispiel https://kept.example.com</string>
+    <string name="server_error_unknown_host">Diese Adresse wurde nicht gefunden. Prüfe die Schreibweise und dein Netzwerk.</string>
+    <string name="server_error_unreachable">Der Server ist nicht erreichbar: %1$s</string>
+    <string name="server_error_certificate">Dem Zertifikat des Servers wird nicht vertraut: %1$s. Eine eigene CA kannst du in den Android-Einstellungen als Nutzerzertifikat installieren.</string>
+    <string name="server_error_blocked">Ein Proxy vor dem Server hat die Anfrage abgelehnt (HTTP %1$d). Verlangt er eine eigene Anmeldung, hinterlege die nötigen Verbindungs-Header.</string>
+    <string name="server_error_http">Der Server hat mit einem Fehler geantwortet (HTTP %1$d).</string>
+    <string name="server_error_not_kept">Unter dieser Adresse antwortet kein Kept-Server.</string>
+    <string name="server_cleartext_title">Unverschlüsselte Verbindung</string>
+    <string name="server_cleartext_text">%1$s nutzt HTTP ohne Verschlüsselung. Wer im selben Netz ist, kann deine Notizen und dein Passwort mitlesen. Nutze das nur in einem vertrauenswürdigen Heimnetz.</string>
+    <string name="server_cleartext_confirm">Trotzdem verbinden</string>
+    <string name="server_empty_title">Noch kein Konto</string>
+    <string name="server_empty_text">Auf diesem Kept-Server gibt es noch kein Konto. Nach dem Verbinden kannst du das erste Administratorkonto anlegen.</string>
+
+    <!-- Anmeldung für den Umzug auf einen Server -->
+    <string name="signin_title">Notizen auf einen Server umziehen</string>
+    <string name="signin_intro">Melde dich bei dem Kept-Server an, der deine Notizen ab jetzt speichern soll. Eine Kopie bleibt auf diesem Gerät.</string>
+    <string name="signin_username">Benutzername</string>
+    <string name="signin_password">Passwort</string>
+    <string name="signin_totp">Zwei-Faktor-Code</string>
+    <string name="signin_totp_hint">6-stelliger Code aus deiner Authenticator-App oder ein 8-stelliger Backup-Code</string>
+    <string name="signin_totp_invalid">Der Zwei-Faktor-Code ist ungültig.</string>
+    <string name="signin_oidc">Mit %1$s anmelden</string>
+    <string name="signin_oidc_failed">Die Anmeldung per SSO ist fehlgeschlagen: %1$s</string>
+    <string name="signin_submit">Anmelden</string>
+    <string name="signin_cancelled">Die Anmeldung wurde abgebrochen.</string>
+    <string name="signin_connection_expired">Die vorbereitete Verbindung ist nicht mehr verfügbar. Melde dich erneut an.</string>
+    <string name="signin_invalid_gateway_header">Ein Gateway-Header für diesen Server ist ungültig.</string>
+
+    <!-- Dateien -->
+    <string name="download_saved">In „Downloads“ gespeichert: %1$s</string>
+    <string name="file_export_cancelled">Für die Sicherung wurde keine Datei gewählt.</string>
+    <string name="file_import_cancelled">Es wurde keine Datei gewählt.</string>
+    <string name="file_transfer_failed">Keptonium konnte die Dateiübertragung nicht abschließen: %1$s</string>
+    <!-- Erinnerungen -->
+    <string name="reminder_default_title">Erinnerung</string>
+    <string name="notification_action_done">Als erledigt markieren</string>
+    <string name="notification_action_remind_again">Erneut erinnern</string>
+    <string name="channel_reminders">Erinnerungen</string>
+    <string name="channel_reminders_description">Zeitbasierte Erinnerungen zu deinen Notizen</string>
+    <string name="test_notification_title">Keptonium-Testbenachrichtigung</string>
+    <string name="test_notification_body">Benachrichtigungen von Keptonium funktionieren auf diesem Gerät.</string>
+    <!-- Widgets -->
+    <string name="widget_list_label">Keptonium-Notizen</string>
+    <string name="widget_list_description">Zeigt zuletzt geänderte, angepinnte oder gefilterte Notizen. Checklisten abhaken und neue Notizen direkt vom Startbildschirm anlegen.</string>
+    <string name="widget_single_label">Keptonium-Notiz</string>
+    <string name="widget_single_description">Pinnt eine Notiz mit ihrem ganzen Inhalt auf den Startbildschirm.</string>
+    <string name="widget_refresh">Aktualisieren</string>
+    <string name="widget_settings">Widget-Einstellungen</string>
+    <string name="widget_open_note">Notiz öffnen</string>
+    <string name="widget_create_plain">Neue Notiz</string>
+    <string name="widget_create_checklist">Neue Checkliste</string>
+    <string name="widget_create_drawing">Neue Zeichnung</string>
+    <string name="widget_create_camera">Neue Foto-Notiz</string>
+    <string name="widget_mode_recent">Zuletzt geändert</string>
+    <string name="widget_mode_pinned">Angepinnte Notizen</string>
+    <string name="widget_mode_label">Nach Label</string>
+    <string name="widget_mode_binder">Nach Binder</string>
+    <string name="widget_status_open_app">Öffne Keptonium, um deine Notizen zu sehen</string>
+    <string name="widget_status_signed_out">Öffne Keptonium und melde dich an</string>
+    <string name="widget_status_offline">Offline · zuletzt bekannte Notizen</string>
+    <string name="widget_empty_open_app">Öffne Keptonium einmal, damit deine Notizen hier erscheinen.</string>
+    <string name="widget_empty_choose_filter">Wähle in den Widget-Einstellungen Labels oder Binder aus.</string>
+    <string name="widget_empty_pinned">Keine angepinnten Notizen</string>
+    <string name="widget_empty_notes">Noch keine Notizen</string>
+    <string name="widget_untitled">Notiz ohne Titel</string>
+    <string name="widget_locked_note">Gesperrte Notiz</string>
+    <string name="widget_locked_text">Öffne Keptonium, um diese Notiz zu entsperren.</string>
+    <string name="widget_single_missing_title">Notiz nicht gefunden</string>
+    <string name="widget_single_missing_text">Tippe, um eine Notiz für dieses Widget auszuwählen.</string>
+    <string name="widget_single_empty_note">Diese Notiz ist leer.</string>
+    <plurals name="widget_more_items">
+        <item quantity="one">+%d weiterer Eintrag</item>
+        <item quantity="other">+%d weitere Einträge</item>
+    </plurals>
+    <string name="widget_config_title">Widget einrichten</string>
+    <string name="widget_config_intro">Lege fest, welche Notizen dieses Widget zeigt und wie es aussieht.</string>
+    <string name="widget_config_content">Notizen</string>
+    <string name="widget_config_no_choices">Noch keine Labels oder Binder. Öffne zuerst Keptonium, damit das Widget deine Notizen kennt.</string>
+    <string name="widget_config_pinned_first">Angepinnte Notizen zuerst</string>
+    <string name="widget_config_create_buttons">Seitenleiste für neue Notizen zeigen</string>
+    <string name="widget_config_create_buttons_hint">Ohne Seitenleiste legt ein + in der Kopfzeile eine neue Notiz an.</string>
+    <string name="widget_config_check_items">Einträge im Widget abhaken</string>
+    <string name="widget_config_check_items_on">Ein Tipp auf einen Checklisten-Eintrag hakt ihn ab.</string>
+    <string name="widget_config_check_items_off">Ein Tipp auf einen Checklisten-Eintrag öffnet die Notiz, statt ihn abzuhaken.</string>
+    <string name="widget_config_add">Widget hinzufügen</string>
+    <string name="widget_config_save">Speichern</string>
+    <string name="widget_single_config_title">Notiz auswählen</string>
+    <string name="widget_single_config_intro">Dieses Widget zeigt den ganzen Inhalt einer Notiz.</string>
+    <string name="widget_single_config_search">Notizen durchsuchen</string>
+    <string name="widget_single_config_no_notes">Noch keine Notizen verfügbar. Öffne zuerst Keptonium.</string>
+    <string name="widget_single_config_no_match">Keine passenden Notizen</string>
+    <!-- Verbindungsoptionen -->
+    <string name="connection_advanced">Erweitert: Gateway-Header und Client-Zertifikat</string>
+    <string name="connection_headers_intro">Nur nötig, wenn ein Proxy oder Zugangs-Gateway vor deinem Server eigene Zugangsdaten verlangt, zum Beispiel ein Cloudflare-Access-Service-Token. Diese Header ersetzen nicht die Anmeldung bei Kept.</string>
+    <string name="connection_add_header">Header hinzufügen</string>
+    <string name="connection_remove_header">Header entfernen</string>
+    <string name="connection_header_name">Header-Name</string>
+    <string name="connection_header_value">Wert (antippen zum Anzeigen)</string>
+    <string name="connection_certificate">Client-Zertifikat (mTLS)</string>
+    <string name="connection_certificate_none">Keins</string>
+    <string name="connection_certificate_choose">Auswählen</string>
+    <string name="connection_certificate_remove">Zertifikat entfernen</string>
+    <string name="connection_problem_empty_name">Gib einen Header-Namen ein.</string>
+    <string name="connection_problem_empty_value">Gib einen Wert ohne Zeilenumbruch ein.</string>
+    <string name="connection_problem_invalid_name">Header-Namen dürfen nur Buchstaben, Ziffern und die Zeichen - _ . enthalten.</string>
+    <string name="connection_problem_blocked">%1$s verwaltet Keptonium selbst, er lässt sich hier nicht setzen.</string>
+    <string name="connection_problem_duplicate">%1$s kommt mehrfach vor.</string>
+    <string name="connection_problem_too_many">Es sind höchstens %1$d Header möglich.</string>
+</resources>

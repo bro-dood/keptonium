@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="custom_url_scheme" translatable="false">kept</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_next">Next</string>
+
+    <!-- Serververbindung -->
+    <string name="server_setup_title">Connect to your Kept server</string>
+    <string name="server_setup_intro">Enter the address of your Kept server. Your notes are then loaded from there and stay in sync across your devices.</string>
+    <string name="server_setup_url_label">Server address</string>
+    <string name="server_setup_connect">Connect</string>
+    <string name="server_forget_failed">Keptonium could not forget the server address.</string>
+    <string name="server_error_invalid_url">Enter a valid address, for example https://kept.example.com</string>
+    <string name="server_error_unknown_host">This address could not be found. Check the spelling and your network.</string>
+    <string name="server_error_unreachable">The server cannot be reached: %1$s</string>
+    <string name="server_error_certificate">The server\'s certificate is not trusted: %1$s. Install your own CA as a user certificate in Android settings if you use one.</string>
+    <string name="server_error_blocked">A proxy in front of the server rejected the request (HTTP %1$d). If it requires its own sign-in, add the connection headers it needs.</string>
+    <string name="server_error_http">The server answered with an error (HTTP %1$d).</string>
+    <string name="server_error_not_kept">No Kept server answers at this address.</string>
+    <string name="server_cleartext_title">Unencrypted connection</string>
+    <string name="server_cleartext_text">%1$s uses HTTP without encryption. Anyone on the same network can read your notes and your password. Only use this on a trusted home network.</string>
+    <string name="server_cleartext_confirm">Connect anyway</string>
+    <string name="server_empty_title">No account yet</string>
+    <string name="server_empty_text">This Kept server has no account yet. After connecting you can create the first administrator account.</string>
+
+    <!-- Anmeldung für den Umzug auf einen Server -->
+    <string name="signin_title">Move your notes to a server</string>
+    <string name="signin_intro">Sign in to the Kept server that should keep your notes from now on. A copy stays on this device.</string>
+    <string name="signin_username">Username</string>
+    <string name="signin_password">Password</string>
+    <string name="signin_totp">Two-factor code</string>
+    <string name="signin_totp_hint">6-digit code from your authenticator app or an 8-character backup code</string>
+    <string name="signin_totp_invalid">The two-factor code is not valid.</string>
+    <string name="signin_oidc">Sign in with %1$s</string>
+    <string name="signin_oidc_failed">Single sign-on failed: %1$s</string>
+    <string name="signin_submit">Sign in</string>
+    <string name="signin_cancelled">Sign-in was cancelled.</string>
+    <string name="signin_connection_expired">The prepared connection is no longer available. Sign in again.</string>
+    <string name="signin_invalid_gateway_header">A gateway header for this server is not valid.</string>
+
+    <!-- Dateien -->
+    <string name="download_saved">Saved to Downloads: %1$s</string>
+    <string name="file_export_cancelled">No file was chosen for the backup.</string>
+    <string name="file_import_cancelled">No file was chosen.</string>
+    <string name="file_transfer_failed">Keptonium could not complete the file transfer: %1$s</string>
+    <!-- Erinnerungen -->
+    <string name="reminder_default_title">Reminder</string>
+    <string name="notification_action_done">Mark as done</string>
+    <string name="notification_action_remind_again">Remind again</string>
+    <string name="channel_reminders">Reminders</string>
+    <string name="channel_reminders_description">Time-based reminders for your notes</string>
+    <string name="test_notification_title">Keptonium test notification</string>
+    <string name="test_notification_body">Notifications from Keptonium work on this device.</string>
+    <!-- Widgets -->
+    <string name="widget_list_label">Keptonium notes</string>
+    <string name="widget_list_description">Shows recent, pinned or filtered notes. Tick checklist items and create notes right from your home screen.</string>
+    <string name="widget_single_label">Keptonium note</string>
+    <string name="widget_single_description">Pins one note with its full content to your home screen.</string>
+    <string name="widget_refresh">Refresh</string>
+    <string name="widget_settings">Widget settings</string>
+    <string name="widget_open_note">Open note</string>
+    <string name="widget_create_plain">New note</string>
+    <string name="widget_create_checklist">New checklist</string>
+    <string name="widget_create_drawing">New drawing</string>
+    <string name="widget_create_camera">New photo note</string>
+    <string name="widget_mode_recent">Recent notes</string>
+    <string name="widget_mode_pinned">Pinned notes</string>
+    <string name="widget_mode_label">By label</string>
+    <string name="widget_mode_binder">By binder</string>
+    <string name="widget_status_open_app">Open Keptonium to show your notes</string>
+    <string name="widget_status_signed_out">Open Keptonium and sign in</string>
+    <string name="widget_status_offline">Offline · last known notes</string>
+    <string name="widget_empty_open_app">Open Keptonium once to show your notes here.</string>
+    <string name="widget_empty_choose_filter">Choose labels or binders in the widget settings.</string>
+    <string name="widget_empty_pinned">No pinned notes</string>
+    <string name="widget_empty_notes">No notes yet</string>
+    <string name="widget_untitled">Untitled note</string>
+    <string name="widget_locked_note">Locked note</string>
+    <string name="widget_locked_text">Open Keptonium to unlock this note.</string>
+    <string name="widget_single_missing_title">Note not found</string>
+    <string name="widget_single_missing_text">Tap to choose a note for this widget.</string>
+    <string name="widget_single_empty_note">This note is empty.</string>
+    <plurals name="widget_more_items">
+        <item quantity="one">+%d more item</item>
+        <item quantity="other">+%d more items</item>
+    </plurals>
+    <string name="widget_config_title">Set up widget</string>
+    <string name="widget_config_intro">Choose which notes this widget shows and how it looks.</string>
+    <string name="widget_config_content">Notes</string>
+    <string name="widget_config_no_choices">No labels or binders yet. Open Keptonium first so the widget knows your notes.</string>
+    <string name="widget_config_pinned_first">Pinned notes first</string>
+    <string name="widget_config_create_buttons">Show sidebar for new notes</string>
+    <string name="widget_config_create_buttons_hint">Without the sidebar, a + button in the header creates a new note.</string>
+    <string name="widget_config_check_items">Tick items in the widget</string>
+    <string name="widget_config_check_items_on">Tapping a checklist item ticks it off.</string>
+    <string name="widget_config_check_items_off">Tapping a checklist item opens the note instead of ticking it off.</string>
+    <string name="widget_config_add">Add widget</string>
+    <string name="widget_config_save">Save</string>
+    <string name="widget_single_config_title">Choose a note</string>
+    <string name="widget_single_config_intro">This widget shows the full content of one note.</string>
+    <string name="widget_single_config_search">Search notes</string>
+    <string name="widget_single_config_no_notes">No notes available yet. Open Keptonium first.</string>
+    <string name="widget_single_config_no_match">No matching notes</string>
+    <!-- Verbindungsoptionen -->
+    <string name="connection_advanced">Advanced: gateway headers and client certificate</string>
+    <string name="connection_headers_intro">Only needed if a proxy or access gateway in front of your server requires its own credentials, for example a Cloudflare Access service token. These headers do not replace signing in to Kept.</string>
+    <string name="connection_add_header">Add header</string>
+    <string name="connection_remove_header">Remove header</string>
+    <string name="connection_header_name">Header name</string>
+    <string name="connection_header_value">Value (tap to show)</string>
+    <string name="connection_certificate">Client certificate (mTLS)</string>
+    <string name="connection_certificate_none">None</string>
+    <string name="connection_certificate_choose">Choose</string>
+    <string name="connection_certificate_remove">Remove certificate</string>
+    <string name="connection_problem_empty_name">Enter a header name.</string>
+    <string name="connection_problem_empty_value">Enter a value without line breaks.</string>
+    <string name="connection_problem_invalid_name">Header names may only contain letters, digits and - _ . characters.</string>
+    <string name="connection_problem_blocked">%1$s is managed by Keptonium and cannot be set here.</string>
+    <string name="connection_problem_duplicate">%1$s is used more than once.</string>
+    <string name="connection_problem_too_many">At most %1$d headers are possible.</string>
+</resources>
